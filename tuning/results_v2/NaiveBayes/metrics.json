@@ -1,0 +1,96 @@
+{
+  "model": "NaiveBayes",
+  "kind": "ml",
+  "img_size": [
+    96,
+    96
+  ],
+  "scale": "01",
+  "n_features": 27648,
+  "n_train": 1616,
+  "n_val": 165,
+  "n_test": 330,
+  "fit_time_s": 2.4802521700039506,
+  "fit_time_min": 0.04133753616673251,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "numpy": "2.1.3",
+    "opencv": "4.12.0",
+    "pillow": "11.3.0",
+    "scikit-learn": "1.7.0",
+    "xgboost": "3.0.2",
+    "catboost": "1.2.8"
+  },
+  "train_accuracy": 0.5396039603960396,
+  "val_accuracy": 0.46060606060606063,
+  "train_log_loss": 2.920716674567076,
+  "val_log_loss": 3.341531788212397,
+  "val_precision_weighted": 0.4996855286279567,
+  "val_recall_weighted": 0.46060606060606063,
+  "val_f1_weighted": 0.44207840599333026,
+  "val_precision_macro": 0.4919002920317063,
+  "val_recall_macro": 0.41863612164233277,
+  "val_f1_macro": 0.42580249680105486,
+  "val_auc_macro": 0.7179381179008095,
+  "val_auc_micro": 0.7355280073461892,
+  "val_auc_weighted": 0.713390018251472,
+  "pca_components": 200,
+  "test_accuracy": 0.4666666666666667,
+  "test_precision_weighted": 0.4870329948195561,
+  "test_recall_weighted": 0.4666666666666667,
+  "test_f1_weighted": 0.45275676480750476,
+  "test_precision_macro": 0.4746959320872365,
+  "test_recall_macro": 0.4597649988304112,
+  "test_f1_macro": 0.4506149148009612,
+  "test_auc_macro": 0.7596262655675778,
+  "test_auc_micro": 0.7549793388429752,
+  "test_auc_weighted": 0.7471852727616574,
+  "auc_per_class": {
+    "0": 0.7401098188421462,
+    "1": 0.7136852351665854,
+    "2": 0.6313810991654764,
+    "3": 0.8955022250476797,
+    "4": 0.8174529496160013
+  },
+  "confusion_matrix": [
+    [
+      68,
+      11,
+      10,
+      7,
+      5
+    ],
+    [
+      50,
+      27,
+      7,
+      2,
+      11
+    ],
+    [
+      18,
+      1,
+      14,
+      4,
+      10
+    ],
+    [
+      9,
+      2,
+      1,
+      29,
+      3
+    ],
+    [
+      9,
+      5,
+      7,
+      4,
+      16
+    ]
+  ],
+  "finished_at": "2026-11-23T11:20:42"
+}

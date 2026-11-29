@@ -1,0 +1,4 @@
+student,params_M,best config,test macro F1,test accuracy,control (no teacher),KD gain,ms/img
+EfficientNetB0,4.38,ENB5+D201,0.8764,0.8697,0.8113,0.065,3.4
+EfficientNetB2,8.13,ENB5,0.8733,0.8636,0.845,0.0283,4.98
+MobileNetV2,2.59,ENB5+R50,0.8671,0.8576,0.7702,0.0969,2.24

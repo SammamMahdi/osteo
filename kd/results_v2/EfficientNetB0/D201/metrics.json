@@ -1,0 +1,101 @@
+{
+  "model": "EfficientNetB0 [D201]",
+  "student": "EfficientNetB0",
+  "config": "D201",
+  "role": "student",
+  "teacher_set": "A",
+  "teachers": [
+    "D201"
+  ],
+  "n_teachers": 1,
+  "temperature": 3.0,
+  "alpha": 0.3,
+  "fusion": "mean of logits",
+  "img_size": 224,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "params_total": 4378792,
+  "size_mb": 17.505064010620117,
+  "ms_per_image": 3.3952612874600163,
+  "max_epochs": 300,
+  "patience": 20,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "numpy": "2.1.3",
+    "opencv": "4.12.0",
+    "pillow": "11.3.0"
+  },
+  "n_train": 1616,
+  "n_val": 165,
+  "n_test": 330,
+  "epochs_run": 300,
+  "best_epoch": 300,
+  "stopped_early": false,
+  "best_val_loss": 0.6197397708892822,
+  "val_accuracy_at_best": 0.7867878675460815,
+  "final_val_accuracy": 0.7867878675460815,
+  "max_val_accuracy": 0.7867878675460815,
+  "fit_time_s": 3119.6487811260013,
+  "fit_time_min": 51.994146352100024,
+  "time_to_best_s": 3119.0216495679924,
+  "epoch1_s": 32.13570730701031,
+  "median_epoch_s": 10.257549212998128,
+  "test_accuracy": 0.8363636363636363,
+  "test_precision_weighted": 0.8360235541376739,
+  "test_recall_weighted": 0.8363636363636363,
+  "test_f1_weighted": 0.8352538702631364,
+  "test_precision_macro": 0.8475614810721194,
+  "test_recall_macro": 0.8356686456152502,
+  "test_f1_macro": 0.8406728742399506,
+  "test_auc_macro": 0.9748807107435475,
+  "test_auc_micro": 0.9773898071625344,
+  "test_auc_weighted": 0.9686509932751097,
+  "auc_per_class": {
+    "0": 0.9727182325219422,
+    "1": 0.9399141630901288,
+    "2": 0.971956995714608,
+    "3": 0.9914176732358551,
+    "4": 0.998396489155203
+  },
+  "confusion_matrix": [
+    [
+      92,
+      7,
+      1,
+      1,
+      0
+    ],
+    [
+      14,
+      75,
+      6,
+      1,
+      1
+    ],
+    [
+      2,
+      11,
+      33,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      3,
+      37,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      39
+    ]
+  ],
+  "finished_at": "2026-11-25T21:30:37"
+}

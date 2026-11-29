@@ -1,0 +1,7 @@
+student,set,best config,test macro F1,test accuracy
+EfficientNetB0,A,ENB5+D201,0.8764,0.8697
+EfficientNetB0,B,ENB5+IRV2,0.8727,0.8697
+EfficientNetB2,A,ENB5,0.8733,0.8636
+EfficientNetB2,B,ENB5,0.8733,0.8636
+MobileNetV2,A,ENB5+IRV2,0.8648,0.8606
+MobileNetV2,B,ENB5+R50,0.8671,0.8576

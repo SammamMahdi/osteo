@@ -1,0 +1,4 @@
+optimizer,,sgd
+batch_size,,16
+learning_rate,dropout_rate,
+0.0001,0.5,0.723186975626
