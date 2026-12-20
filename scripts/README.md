@@ -119,3 +119,34 @@ Environment variables worth knowing: `OSTEO_VENV` (default `/mnt/d/FA011/tf_gpu_
 
 Grades 2–4 carried the leakage, so their per-class scores should drop the most, and the macro averages
 with them. The comparisons between models are unaffected, since every model shared the same split.
+
+## Weighted teacher fusion
+
+The main grid fuses the teachers' logits with equal weights, `zF = (1/n) Σ z_i`. Section 9 of
+`kd/KD_MultiTeacher_Distillation.ipynb` trains the same distillations under two other weightings, at the
+same T = 3 and α = 0.3 with everything else unchanged:
+
+| mode | weight of teacher *i* | per image? |
+|---|---|---|
+| `val_f1` | its macro F1 on the **validation** subset, normalised to sum to 1 | no |
+| `confidence` | softmax over teachers of −CE(y, z_i(x)): the teacher closer to the true grade on that training image counts for more | yes |
+
+No weight is derived from the test subset. Each teacher's validation logits and scores are cached as
+`kd/results_v2/teachers/<Teacher>/val_logits.npy` and `val_scores.json` the first time they are needed.
+
+```bash
+./scripts/run_weighted_fusion.sh                                   # both modes, EfficientNetB0, all 7
+                                                                   # configurations with 2+ teachers, then push
+OSTEO_FUSION_CONFIGS=ENB5+D201 ./scripts/run_weighted_fusion.sh    # just the deployed pair (~1.8 h)
+OSTEO_FUSION_MODES=val_f1 ./scripts/run_weighted_fusion.sh         # one weighting
+./scripts/run_weighted_fusion.sh nopush                            # leave the commit to you
+```
+
+From Windows, `scripts\run_weighted_fusion.bat`. About 53 minutes per run on one RTX 4090, so the default
+14 runs take roughly 12.5 hours; resumable like everything else. The teachers, the 36 equal-weight runs
+and the sweep are loaded from `kd/results_v2`, not retrained, so they must exist first.
+
+Results land in `kd/results_v2/_fusion/<mode>/<student>/<config>/` with the usual files, and
+`kd/results_v2/_fusion/summary.csv` puts every run beside its equal-weight counterpart, with the gain in
+macro-F1 points, the val_f1 weights used, the mean confidence weight each teacher received, and the test
+macro F1 of the teacher ensemble itself under equal and val_f1 weights.
