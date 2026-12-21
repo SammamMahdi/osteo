@@ -139,8 +139,16 @@ No weight is derived from the test subset. Each teacher's validation logits and 
                                                                    # configurations with 2+ teachers, then push
 OSTEO_FUSION_CONFIGS=ENB5+D201 ./scripts/run_weighted_fusion.sh    # just the deployed pair (~1.8 h)
 OSTEO_FUSION_MODES=val_f1 ./scripts/run_weighted_fusion.sh         # one weighting
+./scripts/run_weighted_fusion.sh all                               # every teacher combination,
+                                                                   # all three students (~3 days)
 ./scripts/run_weighted_fusion.sh nopush                            # leave the commit to you
 ```
+
+`all` widens the experiment in two ways. Sets A and B share two teachers, so their subsets cover only 11
+of the 15 combinations of ENB5, IRV2, R50 and D201; `all` first trains the missing four (R50+D201,
+ENB5+R50+D201, IRV2+R50+D201 and all four teachers) with equal weights for every student, then runs both
+weightings on all 11 combinations with two or more teachers, for all three students. Combinations with one
+teacher are not re-run under weighting, since a single teacher's weight is always 1.
 
 From Windows, `scripts\run_weighted_fusion.bat`. About 53 minutes per run on one RTX 4090, so the default
 14 runs take roughly 12.5 hours; resumable like everything else. The teachers, the 36 equal-weight runs
