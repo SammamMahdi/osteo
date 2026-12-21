@@ -1,0 +1,7 @@
+{
+  "teacher": "InceptionResNetV2",
+  "key": "IRV2",
+  "n_val": 165,
+  "val_accuracy": 0.8181818181818182,
+  "val_f1_macro": 0.8092394928286012
+}

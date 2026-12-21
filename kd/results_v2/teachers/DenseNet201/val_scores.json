@@ -1,0 +1,7 @@
+{
+  "teacher": "DenseNet201",
+  "key": "D201",
+  "n_val": 165,
+  "val_accuracy": 0.7818181818181819,
+  "val_f1_macro": 0.7718951779214781
+}

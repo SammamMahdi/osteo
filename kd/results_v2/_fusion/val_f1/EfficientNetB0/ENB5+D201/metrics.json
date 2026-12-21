@@ -1,0 +1,114 @@
+{
+  "model": "EfficientNetB0 [ENB5+D201]",
+  "student": "EfficientNetB0",
+  "config": "ENB5+D201",
+  "role": "student",
+  "teacher_set": "A",
+  "teachers": [
+    "ENB5",
+    "D201"
+  ],
+  "n_teachers": 2,
+  "temperature": 3.0,
+  "alpha": 0.3,
+  "fusion": "val_f1",
+  "img_size": 224,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "params_total": 4378792,
+  "size_mb": 17.505064010620117,
+  "ms_per_image": 3.755216412497475,
+  "max_epochs": 300,
+  "patience": 20,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "numpy": "2.1.3",
+    "opencv": "4.12.0",
+    "pillow": "11.3.0"
+  },
+  "n_train": 1616,
+  "n_val": 165,
+  "n_test": 330,
+  "epochs_run": 300,
+  "best_epoch": 300,
+  "stopped_early": false,
+  "best_val_loss": 0.8138147592544556,
+  "val_accuracy_at_best": 0.8005050420761108,
+  "final_val_accuracy": 0.8005050420761108,
+  "max_val_accuracy": 0.8005050420761108,
+  "fit_time_s": 3071.8689816100004,
+  "fit_time_min": 51.19781636016668,
+  "time_to_best_s": 3070.7716781870013,
+  "epoch1_s": 139.711596956,
+  "median_epoch_s": 9.786854261000144,
+  "fusion_weights": {
+    "ENB5": 0.5155947338269828,
+    "D201": 0.4844052661730171
+  },
+  "teacher_val_f1": {
+    "ENB5": 0.8215952975635199,
+    "D201": 0.7718951779214781
+  },
+  "fusion_weights_mean_best_epoch": {
+    "ENB5": 0.5155945420265198,
+    "D201": 0.4844054877758026
+  },
+  "test_accuracy": 0.8606060606060606,
+  "test_precision_weighted": 0.8651533793160586,
+  "test_recall_weighted": 0.8606060606060606,
+  "test_f1_weighted": 0.8615081508549298,
+  "test_precision_macro": 0.8669583048530416,
+  "test_recall_macro": 0.8651974517531574,
+  "test_f1_macro": 0.8641121193697895,
+  "test_auc_macro": 0.9802605665211164,
+  "test_auc_micro": 0.9815013774104684,
+  "test_auc_weighted": 0.9760497036306219,
+  "auc_per_class": {
+    "0": 0.9805006701543517,
+    "1": 0.9550904827220035,
+    "2": 0.9748891060822495,
+    "3": 0.9928480610298792,
+    "4": 0.9979745126170985
+  },
+  "confusion_matrix": [
+    [
+      90,
+      9,
+      1,
+      1,
+      0
+    ],
+    [
+      9,
+      79,
+      7,
+      1,
+      1
+    ],
+    [
+      1,
+      6,
+      40,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      36,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      39
+    ]
+  ],
+  "finished_at": "2026-12-21T20:08:58"
+}

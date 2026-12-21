@@ -1,0 +1,7 @@
+{
+  "teacher": "Custom-ENB5",
+  "key": "ENB5",
+  "n_val": 165,
+  "val_accuracy": 0.8242424242424242,
+  "val_f1_macro": 0.8215952975635199
+}

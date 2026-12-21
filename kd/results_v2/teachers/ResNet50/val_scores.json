@@ -1,0 +1,7 @@
+{
+  "teacher": "ResNet50",
+  "key": "R50",
+  "n_val": 165,
+  "val_accuracy": 0.8363636363636363,
+  "val_f1_macro": 0.8413034024102428
+}
