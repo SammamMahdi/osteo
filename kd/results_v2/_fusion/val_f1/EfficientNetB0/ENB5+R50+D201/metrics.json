@@ -1,0 +1,118 @@
+{
+  "model": "EfficientNetB0 [ENB5+R50+D201]",
+  "student": "EfficientNetB0",
+  "config": "ENB5+R50+D201",
+  "role": "student",
+  "teacher_set": "neither",
+  "teachers": [
+    "ENB5",
+    "R50",
+    "D201"
+  ],
+  "n_teachers": 3,
+  "temperature": 3.0,
+  "alpha": 0.3,
+  "fusion": "val_f1",
+  "img_size": 224,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "params_total": 4378792,
+  "size_mb": 17.505064010620117,
+  "ms_per_image": 3.8684514312080864,
+  "max_epochs": 300,
+  "patience": 20,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "numpy": "2.1.3",
+    "opencv": "4.12.0",
+    "pillow": "11.3.0"
+  },
+  "n_train": 1616,
+  "n_val": 165,
+  "n_test": 330,
+  "epochs_run": 300,
+  "best_epoch": 300,
+  "stopped_early": false,
+  "best_val_loss": 0.7718092203140259,
+  "val_accuracy_at_best": 0.8140404224395752,
+  "final_val_accuracy": 0.8140404224395752,
+  "max_val_accuracy": 0.8140404224395752,
+  "fit_time_s": 2961.3563032129896,
+  "fit_time_min": 49.35593838688316,
+  "time_to_best_s": 2960.700281747835,
+  "epoch1_s": 137.4119061340025,
+  "median_epoch_s": 9.479691912987619,
+  "fusion_weights": {
+    "ENB5": 0.33743936397349106,
+    "R50": 0.3455337267142745,
+    "D201": 0.31702690931223443
+  },
+  "teacher_val_f1": {
+    "ENB5": 0.8215952975635199,
+    "R50": 0.8413034024102428,
+    "D201": 0.7718951779214781
+  },
+  "fusion_weights_mean_best_epoch": {
+    "ENB5": 0.3374394178390503,
+    "R50": 0.3455336093902588,
+    "D201": 0.3170270323753357
+  },
+  "test_accuracy": 0.8727272727272727,
+  "test_precision_weighted": 0.8725540533338071,
+  "test_recall_weighted": 0.8727272727272727,
+  "test_f1_weighted": 0.8725943106267333,
+  "test_precision_macro": 0.8785609642174534,
+  "test_recall_macro": 0.8789106853270084,
+  "test_f1_macro": 0.878675434501378,
+  "test_auc_macro": 0.9785521198256806,
+  "test_auc_micro": 0.9806450872359964,
+  "test_auc_weighted": 0.9739531577987179,
+  "auc_per_class": {
+    "0": 0.9790306541571188,
+    "1": 0.9507543913986107,
+    "2": 0.9738365536425833,
+    "3": 0.9914176732358551,
+    "4": 0.9977213266942359
+  },
+  "confusion_matrix": [
+    [
+      91,
+      8,
+      1,
+      1,
+      0
+    ],
+    [
+      11,
+      80,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      7,
+      38,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      40,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      39
+    ]
+  ],
+  "finished_at": "2026-12-23T02:53:46"
+}

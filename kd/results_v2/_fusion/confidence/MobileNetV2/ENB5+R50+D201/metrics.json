@@ -1,0 +1,109 @@
+{
+  "model": "MobileNetV2 [ENB5+R50+D201]",
+  "student": "MobileNetV2",
+  "config": "ENB5+R50+D201",
+  "role": "student",
+  "teacher_set": "neither",
+  "teachers": [
+    "ENB5",
+    "R50",
+    "D201"
+  ],
+  "n_teachers": 3,
+  "temperature": 3.0,
+  "alpha": 0.3,
+  "fusion": "confidence",
+  "img_size": 224,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "params_total": 2587205,
+  "size_mb": 10.424469947814941,
+  "ms_per_image": 2.2341552499710815,
+  "max_epochs": 300,
+  "patience": 20,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.19.0",
+    "keras": "3.10.0",
+    "numpy": "2.1.3",
+    "opencv": "4.12.0",
+    "pillow": "11.3.0"
+  },
+  "n_train": 1616,
+  "n_val": 165,
+  "n_test": 330,
+  "epochs_run": 300,
+  "best_epoch": 300,
+  "stopped_early": false,
+  "best_val_loss": 1.1076735258102417,
+  "val_accuracy_at_best": 0.7711918950080872,
+  "final_val_accuracy": 0.7711918950080872,
+  "max_val_accuracy": 0.7711918950080872,
+  "fit_time_s": 2994.390083282022,
+  "fit_time_min": 49.906501388033696,
+  "time_to_best_s": 2993.7432932468364,
+  "epoch1_s": 113.94321372898412,
+  "median_epoch_s": 9.657607575994916,
+  "fusion_weights": "per image",
+  "fusion_weights_mean_best_epoch": {
+    "ENB5": 0.3645501434803009,
+    "R50": 0.3559678792953491,
+    "D201": 0.27948200702667236
+  },
+  "test_accuracy": 0.8393939393939394,
+  "test_precision_weighted": 0.8504251304251305,
+  "test_recall_weighted": 0.8393939393939394,
+  "test_f1_weighted": 0.8393116086915807,
+  "test_precision_macro": 0.8654811854811856,
+  "test_recall_macro": 0.8342445120880997,
+  "test_f1_macro": 0.8444612630621023,
+  "test_auc_macro": 0.9724102276536322,
+  "test_auc_micro": 0.9725941230486684,
+  "test_auc_weighted": 0.9679605608409392,
+  "auc_per_class": {
+    "0": 0.9779065242768818,
+    "1": 0.9403566213884341,
+    "2": 0.9629351176603264,
+    "3": 0.9903051493960586,
+    "4": 0.9905477255464595
+  },
+  "confusion_matrix": [
+    [
+      84,
+      15,
+      1,
+      1,
+      0
+    ],
+    [
+      6,
+      86,
+      3,
+      1,
+      1
+    ],
+    [
+      1,
+      15,
+      29,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      40,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      38
+    ]
+  ],
+  "finished_at": "2026-12-23T23:16:54"
+}
